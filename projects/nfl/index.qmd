@@ -1,0 +1,43 @@
+---
+title: "Predicting NFL Game Outcomes"
+description: "Integrated play-by-play and game-score data to explore supervised classification, with a focus on Random Forest."
+date: 2025-12-05
+date-format: "MMMM YYYY"
+categories: [Python, Machine Learning, Random Forest]
+image: random_forest_feature_importance.png
+---
+
+[Fall 2025 · Team project · Python for Data Science]{.eyebrow}
+
+[View on GitHub](https://github.com/manuellanaoussi/NFL-Game-Outcome-Prediction){.btn-main}
+
+## The question
+
+Can historical team performance metrics help explain and classify NFL game outcomes? Our team combined play-by-play and score data from the 2023 and 2024 seasons, with a binary home-team-win target.
+
+## My contribution
+
+I contributed to data cleaning and preparation, and developed exploratory Random Forest models. I examined classifier performance and feature importance to better understand which predictors influenced the model.
+
+## Our approach
+
+- Integrated play-by-play data from NFLsavant and game scores from ESPN.
+- Standardized team identifiers and dates, and explored offensive and defensive metrics.
+- Engineered features including points, turnovers, yards per play, big plays and success rates.
+- Compared Logistic Regression, Linear SVM and Random Forest in the original study.
+
+## What the analysis showed
+
+![Random Forest feature importance for my preliminary 200-tree experiment.](random_forest_feature_importance.png){width=100%}
+
+Average points scored, average yards allowed per play and average yards per play ranked highly in my archived Random Forest experiment. The plot reflects the preliminary experiment, not the final team model.
+
+![Original exploratory distribution of yardage by down.](yards_by_down.png){width=85%}
+
+## What I learned
+
+This project developed my skills in combining data sources, engineering domain-specific features and evaluating supervised learning models. It also highlighted the importance of preventing data leakage and designing meaningful validation strategies.
+
+The original model comparisons used different evaluation setups, and the archived Random Forest experiment was preliminary. I would use pregame-only features, one row per game and a chronological holdout to establish reliable forecasting performance. The repository preserves the historical notebooks rather than a fully reproduced final pipeline.
+
+[Explore the notebooks on GitHub](https://github.com/manuellanaoussi/NFL-Game-Outcome-Prediction){.btn-line}

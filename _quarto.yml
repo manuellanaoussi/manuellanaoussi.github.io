@@ -1,0 +1,39 @@
+# THE CONTROL PANEL: settings that apply to every page.
+# Indentation matters in this file. Use spaces, never tabs.
+
+project:
+  type: website
+  render:
+    - index.qmd
+    - about.qmd
+    - projects/*/index.qmd
+  output-dir: docs            # the finished site is built here, GitHub Pages reads it
+  resources:                  # files to copy into the finished site as they are
+    - images/
+    - Manuella-Naoussi-Resume.pdf
+    - .nojekyll
+
+website:
+  title: "Manuella Naoussi"          # EDIT: shown top left and in the browser tab
+  page-footer:
+    left: "Manuella Naoussi · Data Science & Analytics"
+  navbar:
+    left:
+      - text: Projects
+        href: index.qmd#projects
+      - text: About
+        href: about.qmd
+    right:
+      - icon: github
+        href: https://github.com/manuellanaoussi      # EDIT
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/manuella-koodjo/
+        aria-label: LinkedIn
+
+format:
+  html:
+    theme: [cosmo, theme.scss]   # cosmo is the base, theme.scss is your own look on top
+    toc: false
+    code-fold: true              # code starts hidden, readers click to open it
+    fig-responsive: true

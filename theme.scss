@@ -1,0 +1,105 @@
+/*-- scss:defaults --*/
+// THE LOOK. Change these values first: they control the whole site.
+
+$paper:   #f7f4eb;   // cream: page background
+$ink:     #1f2d27;   // near-black green: headings
+$accent:  #2a4b3c;   // forest green: links, buttons, italic line
+$sage:    #e2e8dc;   // pale sage: portrait panel and tags
+$line:    #d5d6c8;   // thin divider lines
+
+$body-bg:                  $paper;
+$body-color:               #4a5650;
+$link-color:               $accent;
+$font-family-sans-serif:   'Segoe UI', system-ui, sans-serif;
+$headings-font-family:     Georgia, 'Times New Roman', serif;
+$headings-font-weight:     400;
+$headings-color:           $ink;
+$font-size-root:           17px;
+$navbar-bg:                $paper;
+$navbar-fg:                $ink;
+$navbar-hl:                $accent;
+
+/*-- scss:rules --*/
+// THE DETAILS. The name after each dot matches a {.name} in the .qmd files.
+
+body { line-height: 1.65; }
+h1, h2, h3, .title { font-weight: 400 !important; }
+h2 { border-bottom: none; font-size: 2.4rem; letter-spacing: -.02em; }
+
+// Menu bar
+.navbar { border-bottom: 1px solid $line; }
+.navbar-title { font-family: Georgia, serif; font-size: 1.5rem; color: $accent; }
+
+// Keeps content centered with room at the sides
+.wrap { max-width: 1170px; margin: 0 auto; padding: 0 1.5rem 5rem; }
+
+// Top of the home page: words on the left, portrait on the right
+.hero { display: flex; flex-wrap: wrap; align-items: center; gap: 3rem 6rem; padding: 4.5rem 0 4rem; margin-bottom: 3.5rem; border-bottom: 1px solid $line; }
+.hero-words { flex: 1 1 480px; }
+.hero h1 { margin: 1rem 0 1.75rem; font-size: clamp(2.7rem, 5.6vw, 5rem); line-height: 1.06; letter-spacing: -.035em; }
+.tagline { display: block; color: $accent; font-style: italic; }
+.eyebrow { color: $accent; font-size: .8rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+.hero-text { max-width: 36rem; margin-bottom: 1.75rem; font-size: 1.1rem; }
+
+.portrait { flex: 0 1 410px; min-width: 260px; aspect-ratio: 4 / 5; padding: 1rem; box-sizing: border-box; background: $sage; border: 1px solid #bccab8; }
+.portrait p { height: 100%; margin: 0; display: flex; align-items: center; justify-content: center; border: 1px solid #93a594; }
+.portrait figure, .portrait .quarto-figure { height: 100%; margin: 0; }
+.portrait img { width: 100%; height: 100%; min-width: 0; object-fit: cover; object-position: center 35%; }
+
+// Buttons
+.btn-main, .btn-line { display: inline-block; padding: .65rem 1.25rem; margin: 0 .5rem .5rem 0; border: 1px solid $accent; border-radius: 3px; font-weight: 600; text-decoration: none; }
+.btn-main { background: $accent; color: #ffffff; }
+.btn-line { color: $accent; }
+.btn-main:hover { background: $ink; color: #ffffff; }
+.btn-line:hover { background: $sage; color: $ink; }
+
+// Project cards
+.section-note { margin-bottom: 1.75rem; }
+.quarto-grid-item { background: #fffdf7; border: 1px solid $line; border-radius: 3px; overflow: hidden; }
+.quarto-grid-item:hover { border-color: $accent; }
+.quarto-grid-item .listing-title { font-family: Georgia, serif; font-size: 1.4rem; color: $ink; }
+.quarto-grid-item .card-img-top { object-fit: cover; }
+.listing-category, .quarto-category { background: $sage; color: $ink !important; opacity: 1 !important; border: none !important; border-radius: 3px; padding: .2rem .55rem !important; }
+
+// Keep the full analytical chart visible on the biodiesel project card.
+.quarto-grid-item .card-img-top[src*="biodiesel_event_plot.png"] { object-fit: contain; background: #fff; }
+
+// Case studies and feature
+.featured-project { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem; padding: 2rem; margin: 1.2rem 0 3.5rem; border: 1px solid $line; background: #fffdf7; }
+.featured-copy h3 { font-size: 2rem; line-height: 1.18; margin: .7rem 0 1rem; }
+.featured-visual img { display: block; width: 100%; height: auto; }
+.featured-visual p, .featured-visual figure { margin: 0; }
+.feature-note { padding: .8rem 1rem; background: $sage; border-left: 3px solid $accent; margin: 1.5rem 0; }
+.metric-strip { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: .9rem; margin: 1.5rem 0 2rem; }
+.metric { padding: 1rem .9rem; border: 1px solid $line; background: #fffdf7; }
+.metric p { margin: 0; font-size: .92rem; }
+.metric-number { font: 2rem Georgia,serif; color: $accent; letter-spacing: -.04em; }
+.chart-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; align-items: start; }
+.chart-pair img { width: 100%; height: auto; }
+.workflow { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.2rem 0; }
+.workflow p { margin: 0; }
+.workflow-step { display: inline-block; background: $sage; padding: .5rem .8rem; border: 1px solid $line; }
+.quarto-grid-item .card-img-top { object-fit: contain; padding: .5rem; background: #fff; }
+.quarto-grid-item .listing-description { line-height: 1.5; }
+.quarto-grid-item .listing-date { color: #55665d; }
+.portfolio-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .85rem;
+  margin-top: 1.6rem;
+  &.capstone-photos { grid-template-columns: 16fr 9fr; }
+  p { margin: 0; }
+  img { display: block; width: 100%; height: auto; }
+  @media (max-width: 600px) {
+    &, &.capstone-photos { grid-template-columns: 1fr; }
+    &.capstone-photos p:last-child { width: 78%; margin: auto; }
+  }
+}
+.photo-caption { display: block; margin-top: .6rem; color: $accent; font: italic 1rem/1.5 Georgia, serif; }
+@media (max-width: 700px) {
+  .hero { padding: 2.5rem 0; gap: 1.5rem; }
+  .portrait { flex-basis: 100%; min-width: 0; max-width: 290px; aspect-ratio: 4 / 3; }
+  .featured-project, .chart-pair { grid-template-columns: 1fr; padding: 1rem; }
+  .metric-strip { grid-template-columns: 1fr; }
+  h2 { font-size: 1.85rem; }
+}

@@ -1,0 +1,48 @@
+---
+title: "About me"
+---
+
+[Data Science & Analytics]{.eyebrow}
+
+I'm Manuella Naoussi, a master's student in Data Science and Analytics at Kennesaw State University. I am passionate about bringing meaning to messy data and transforming it into insights that help people understand problems and make informed decisions.
+
+I enjoy following a question from the first look at the data to explaining what a model can and can’t tell us. My projects range from studying how depressive symptoms change over time to deciding when to reorder spare parts.
+
+I’m a loving person, and helping others is one of the things that brings me the most joy. It’s also what I love about teaching, especially when I get to see a student work through a tricky problem and have that “I get it!” moment.
+
+I love decorating, and I’m the kind of person who notices the little details that make a space feel like home. I brought that same care to this corner of the internet. Even the shades of green you see here were a deliberate choice. To me, they represent growth, and I wanted this portfolio to show how I’m growing with each project.
+
+## Technical skills
+
+- **Programming and data preparation:** Python, R, SAS, pandas, NumPy, cross-source data integration and cleaning.
+- **Statistics and machine learning:** regression, weighted least squares, hypothesis testing, Random Forest, supervised classification, mixed-effects and longitudinal growth models.
+- **Decision analytics:** forecasting, reorder-policy optimization, simulation and service-level analysis.
+- **Visualization and communication:** ggplot2, matplotlib, Power BI and technical reports.
+
+## Teaching experience
+
+As a Graduate Teaching Assistant at Kennesaw State University, I help students learn Python and Java in introductory programming labs. During labs and office hours, I guide students through coding exercises and give feedback on their solutions.
+
+Teaching has changed how I explain technical ideas. When one explanation doesn’t click, I look for another way to break down the problem.
+
+::: {.portfolio-photos}
+![](images/programming-lab.jpg){fig-alt="Manuella with students beside the computer workstations in a programming lab."}
+
+![](images/programming-class.jpg){fig-alt="Manuella and a second group of programming students gathered by the classroom whiteboard."}
+:::
+
+[With my programming students at Kennesaw State University.]{.photo-caption}
+
+## Education
+
+**Master of Science in Data Science and Analytics**  
+Kennesaw State University · Expected graduation: May 2027
+
+**Bachelor of Science in Computer Science**  
+Kennesaw State University · Graduated May 2025
+
+## Connect
+
+[Download résumé (PDF)](Manuella-Naoussi-Resume.pdf){.btn-line download="Manuella-Naoussi-Resume.pdf"}
+[GitHub](https://github.com/manuellanaoussi){.btn-main}
+[LinkedIn](https://www.linkedin.com/in/manuella-koodjo/){.btn-line}

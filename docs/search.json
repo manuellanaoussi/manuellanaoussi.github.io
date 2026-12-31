@@ -1,0 +1,275 @@
+[
+  {
+    "objectID": "projects/retail/index.html",
+    "href": "projects/retail/index.html",
+    "title": "What Drives Retail Profitability?",
+    "section": "",
+    "text": "Spring 2026 · Team project · STAT 7210 Applied Regression\nView on GitHub"
+  },
+  {
+    "objectID": "projects/retail/index.html#the-problem",
+    "href": "projects/retail/index.html#the-problem",
+    "title": "What Drives Retail Profitability?",
+    "section": "The problem",
+    "text": "The problem\nHow do pricing, discounts, shipping costs and market characteristics relate to profit? Our project used the Global Superstore dataset, covering 51,290 retail transactions across seven markets. The final analysis retained 51,287 observations after influence diagnostics and sensitivity analysis."
+  },
+  {
+    "objectID": "projects/retail/index.html#my-contribution",
+    "href": "projects/retail/index.html#my-contribution",
+    "title": "What Drives Retail Profitability?",
+    "section": "My contribution",
+    "text": "My contribution\nI led the analytical work, including data preparation, regression development, diagnostic assessment, variable selection and final model interpretation. My teammate, Niya Antoine, supported the project by reviewing the analyses and verifying the results."
+  },
+  {
+    "objectID": "projects/retail/index.html#analytical-approach",
+    "href": "projects/retail/index.html#analytical-approach",
+    "title": "What Drives Retail Profitability?",
+    "section": "Analytical approach",
+    "text": "Analytical approach\n\nExplored relationships among sales, profit, quantity, discount and shipping costs.\nBuilt an OLS regression model and evaluated its assumptions, multicollinearity and influential observations.\nInvestigated transformations and implemented Weighted Least Squares (WLS) to address nonconstant variance.\nUsed AIC-based model selection and assessed the Sales × Discount interaction with robust standard errors."
+  },
+  {
+    "objectID": "projects/retail/index.html#results",
+    "href": "projects/retail/index.html#results",
+    "title": "What Drives Retail Profitability?",
+    "section": "Results",
+    "text": "Results\n\n\n51,287\nFinal sample\n\n\n0.669\nReported adjusted weighted R²\n\n\n−1.547\nSales × Discount coefficient\n\n\nThe negative Sales × Discount interaction suggests that, conditional on the other modeled predictors, the marginal association of discount with profit becomes more negative as sales increase. This supports a closer look at discount policies for higher-value orders.\n\n\n\nOriginal correlation and scatterplot matrix for continuous predictors."
+  },
+  {
+    "objectID": "projects/retail/index.html#model-diagnostics",
+    "href": "projects/retail/index.html#model-diagnostics",
+    "title": "What Drives Retail Profitability?",
+    "section": "Model diagnostics",
+    "text": "Model diagnostics\n\n\n\n\n\nInitial ordinary least squares residuals versus fitted values.\n\n\n\n\n\n\n\nWeighted least squares residuals versus fitted values.\n\n\n\n\nWeighting changed the residual pattern. The final model still showed departures in the tails, so the diagnostics should not be interpreted as proof that every assumption holds."
+  },
+  {
+    "objectID": "projects/retail/index.html#what-i-learned",
+    "href": "projects/retail/index.html#what-i-learned",
+    "title": "What Drives Retail Profitability?",
+    "section": "What I learned",
+    "text": "What I learned\nI gained experience moving beyond fitting a model to evaluating its assumptions, investigating influential points, comparing alternatives and interpreting interactions in a business context. These observational associations are not causal; the reported fit is sample-based, and the original prepared workbook was not available for independent reproduction.\nExplore the R analysis and research poster"
+  },
+  {
+    "objectID": "projects/inventory/index.html",
+    "href": "projects/inventory/index.html",
+    "title": "Inventory Optimization for Southern Company",
+    "section": "",
+    "text": "Fall 2026 · Industry capstone · Southern Company"
+  },
+  {
+    "objectID": "projects/inventory/index.html#the-business-challenge",
+    "href": "projects/inventory/index.html#the-business-challenge",
+    "title": "Inventory Optimization for Southern Company",
+    "section": "The business challenge",
+    "text": "The business challenge\nSpare-parts inventory ties up capital, but insufficient stock can compromise service and operational reliability. Our team partnered with Southern Company to investigate how reorder points and reorder quantities could be improved while meeting service-level targets appropriate to each item’s criticality."
+  },
+  {
+    "objectID": "projects/inventory/index.html#my-contribution",
+    "href": "projects/inventory/index.html#my-contribution",
+    "title": "Inventory Optimization for Southern Company",
+    "section": "My contribution",
+    "text": "My contribution\nI analyzed inventory and optimized two decisions for each item I worked on. The reorder point determines when to place an order, and the reorder quantity determines how much to buy. I helped our team compare how different combinations affected inventory levels and service reliability.\n\n\n\n\nOur Southern Company capstone presentation and first-prize award, December 2026."
+  },
+  {
+    "objectID": "projects/inventory/index.html#the-analytical-workflow",
+    "href": "projects/inventory/index.html#the-analytical-workflow",
+    "title": "Inventory Optimization for Southern Company",
+    "section": "The analytical workflow",
+    "text": "The analytical workflow\n\nData cleaning\nLead-time analysis\nItem segmentation\nDemand forecasting\nDaily replay simulation\nPower BI dashboard\n\nWe evaluated inventory decisions using different service-level requirements (90%, 95% and 98%). Rather than treating every item the same, the analysis prioritized the reliability needs of more critical materials while seeking inventory savings where feasible."
+  },
+  {
+    "objectID": "projects/inventory/index.html#results",
+    "href": "projects/inventory/index.html#results",
+    "title": "Inventory Optimization for Southern Company",
+    "section": "Results",
+    "text": "Results\n\n\n~$13M\nPotential inventory reduction\n\n\n94.9%\nItems meeting or exceeding target service\n\n\n~21,000\nItems with optimized policies\n\n\nThe modeled recommendations indicated a potential reduction of approximately $13 million, or roughly 9% of on-hand inventory value, across approximately 38,000 optimizable items. Most projected savings arose in the 90% service-level segment; in the more critical segments, the focus remained on reliability.\n\n\n\nSummary of reported modeled capstone outcomes."
+  },
+  {
+    "objectID": "projects/inventory/index.html#business-impact",
+    "href": "projects/inventory/index.html#business-impact",
+    "title": "Inventory Optimization for Southern Company",
+    "section": "Business impact",
+    "text": "Business impact\nThe analysis illustrates how data-driven inventory policies can potentially release working capital while respecting service requirements. A Power BI dashboard brought the team’s results together for decision-makers.\nThese are projected results from the team’s modeled scenarios, not confirmed realized savings or a guarantee of future service performance. The study was a team effort, and the company data, code and internal dashboard are not shared in this public portfolio."
+  },
+  {
+    "objectID": "projects/inventory/index.html#what-i-learned",
+    "href": "projects/inventory/index.html#what-i-learned",
+    "title": "Inventory Optimization for Southern Company",
+    "section": "What I learned",
+    "text": "What I learned\nThis industry collaboration strengthened my experience translating uncertain demand and operational constraints into practical analytical decisions. It also reinforced the importance of balancing technical optimization with business priorities and communicating recommendations clearly."
+  },
+  {
+    "objectID": "projects/addhealth/index.html",
+    "href": "projects/addhealth/index.html",
+    "title": "Depressive Symptom Trajectories from Adolescence to Adulthood",
+    "section": "",
+    "text": "Fall 2026 · Team project · STAT 7235 Applied Longitudinal Analysis\nView on GitHub"
+  },
+  {
+    "objectID": "projects/addhealth/index.html#the-research-question",
+    "href": "projects/addhealth/index.html#the-research-question",
+    "title": "Depressive Symptom Trajectories from Adolescence to Adulthood",
+    "section": "The research question",
+    "text": "The research question\nHow are adolescent economic hardship and family dynamics associated with depressive symptom trajectories from adolescence into adulthood?\nWe analyzed the National Longitudinal Study of Adolescent to Adult Health (Add Health), using public-use data from Waves I–IV. The outcome was a harmonized nine-item CES-D depressive symptom score (0–27).\n\n\n3,331\nParticipants\n\n\n13,324\nRepeated observations\n\n\n0.41\nEmpty-model ICC"
+  },
+  {
+    "objectID": "projects/addhealth/index.html#my-contribution",
+    "href": "projects/addhealth/index.html#my-contribution",
+    "title": "Depressive Symptom Trajectories from Adolescence to Adulthood",
+    "section": "My contribution",
+    "text": "My contribution\nMeriem El Omrani led the literature review. We collaborated on data cleaning and preparation, and I developed the statistical analysis code, including growth modeling, model comparison and diagnostics in SAS. We worked together to interpret the findings."
+  },
+  {
+    "objectID": "projects/addhealth/index.html#analytical-approach",
+    "href": "projects/addhealth/index.html#analytical-approach",
+    "title": "Depressive Symptom Trajectories from Adolescence to Adulthood",
+    "section": "Analytical approach",
+    "text": "Analytical approach\n\nExplored and harmonized variables across survey waves using Python, including missing-value recoding and CES-D score construction.\nRestructured repeated measurements for longitudinal analysis, centering age at 16.\nUsed SAS PROC MIXED to compare empty, linear and quadratic growth models and estimate between-person variability.\nFitted conditional models with baseline covariates, random age effects and selected cross-level interactions.\nEvaluated model fit and residual diagnostics."
+  },
+  {
+    "objectID": "projects/addhealth/index.html#key-findings",
+    "href": "projects/addhealth/index.html#key-findings",
+    "title": "Depressive Symptom Trajectories from Adolescence to Adulthood",
+    "section": "Key findings",
+    "text": "Key findings\n\n\n\nEstimated mean CES-D scores across the four survey waves.\n\n\nThe reference profile exhibited a U-shaped age pattern, with a model-estimated minimum around age 23–24. The empty-model ICC indicates that approximately 41% of the variance was between participants.\n\n\n\nSelected adjusted differences in CES-D scores at age 16.\n\n\nAt age 16, economic hardship was associated with a 0.82-point higher symptom score after adjustment. The split/one-parent and deceased-parent categories were also associated with higher scores than living with both parents. The individual hardship-by-age interaction tests were not statistically significant; this does not establish that the association is identical at all ages."
+  },
+  {
+    "objectID": "projects/addhealth/index.html#what-i-learned",
+    "href": "projects/addhealth/index.html#what-i-learned",
+    "title": "Depressive Symptom Trajectories from Adolescence to Adulthood",
+    "section": "What I learned",
+    "text": "What I learned\nThis project strengthened my ability to prepare complex repeated measures, model change over time, interpret random and fixed effects, and communicate evidence responsibly. Complete-case selection and residual nonnormality are limitations, and the observational study cannot establish causation. CES-D scores measure symptoms rather than clinical diagnoses.\nFor participant privacy, the repository includes selected code and aggregate visualizations only, not individual-level data or saved outputs.\nExplore the Python and SAS code"
+  },
+  {
+    "objectID": "index.html#projects",
+    "href": "index.html#projects",
+    "title": "Manuella Naoussi",
+    "section": "Featured project",
+    "text": "Featured project\n\n\nIndustry capstone · Fall 2026 · First prize\n\nInventory Optimization for Southern Company\nOur team used demand analysis, inventory policy optimization and simulation to identify a modeled inventory reduction of approximately $13 million while prioritizing service reliability.\nExplore the case study\n\n\n\n\n\n\nReported modeled capstone outcomes."
+  },
+  {
+    "objectID": "index.html#selected-coursework",
+    "href": "index.html#selected-coursework",
+    "title": "Manuella Naoussi",
+    "section": "Selected coursework",
+    "text": "Selected coursework\n\nFrom energy markets and sports analytics to public health and industry optimization, these projects reflect my growth across the master’s program.\n\n\n\n\n\n\n\n\n\n\n\nDepressive Symptom Trajectories from Adolescence to Adulthood\n\n\n\nPython\n\nSAS\n\nLongitudinal Analysis\n\nMixed Effects\n\n\n\nHarmonized longitudinal survey waves and analyzed economic hardship, family dynamics and depressive symptoms using multilevel growth models.\n\n\n\nDec 6, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Drives Retail Profitability?\n\n\n\nR\n\nApplied Regression\n\nWLS\n\nBusiness Analytics\n\n\n\nApplied regression, weighted least squares, and interaction effects to uncover associations with profit across global markets.\n\n\n\nMay 1, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPredicting NFL Game Outcomes\n\n\n\nPython\n\nMachine Learning\n\nRandom Forest\n\n\n\nIntegrated play-by-play and game-score data to explore supervised classification, with a focus on Random Forest.\n\n\n\nDec 5, 2025\n\n\n\n\n\n\n\n\n\n\n\n\n\nWhat Drives Biodiesel Prices?\n\n\n\nR\n\nRegression\n\nTime Series\n\nEnergy Analytics\n\n\n\nExploring the relationship between U.S. biodiesel prices, fossil diesel, feedstock markets, and major economic events.\n\n\n\nDec 1, 2025\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About me",
+    "section": "",
+    "text": "Data Science & Analytics\nI’m Manuella Naoussi, a master’s student in Data Science and Analytics at Kennesaw State University. I am passionate about bringing meaning to messy data and transforming it into insights that help people understand problems and make informed decisions.\nI enjoy following a question from the first look at the data to explaining what a model can and can’t tell us. My projects range from studying how depressive symptoms change over time to deciding when to reorder spare parts.\nI’m a loving person, and helping others is one of the things that brings me the most joy. It’s also what I love about teaching, especially when I get to see a student work through a tricky problem and have that “I get it!” moment.\nI love decorating, and I’m the kind of person who notices the little details that make a space feel like home. I brought that same care to this corner of the internet. Even the shades of green you see here were a deliberate choice. To me, they represent growth, and I wanted this portfolio to show how I’m growing with each project."
+  },
+  {
+    "objectID": "about.html#technical-skills",
+    "href": "about.html#technical-skills",
+    "title": "About me",
+    "section": "Technical skills",
+    "text": "Technical skills\n\nProgramming and data preparation: Python, R, SAS, pandas, NumPy, cross-source data integration and cleaning.\nStatistics and machine learning: regression, weighted least squares, hypothesis testing, Random Forest, supervised classification, mixed-effects and longitudinal growth models.\nDecision analytics: forecasting, reorder-policy optimization, simulation and service-level analysis.\nVisualization and communication: ggplot2, matplotlib, Power BI and technical reports."
+  },
+  {
+    "objectID": "about.html#teaching-experience",
+    "href": "about.html#teaching-experience",
+    "title": "About me",
+    "section": "Teaching experience",
+    "text": "Teaching experience\nAs a Graduate Teaching Assistant at Kennesaw State University, I help students learn Python and Java in introductory programming labs. During labs and office hours, I guide students through coding exercises and give feedback on their solutions.\nTeaching has changed how I explain technical ideas. When one explanation doesn’t click, I look for another way to break down the problem.\n\n\n\n\nWith my programming students at Kennesaw State University."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About me",
+    "section": "Education",
+    "text": "Education\nMaster of Science in Data Science and Analytics\nKennesaw State University · Expected graduation: May 2027\nBachelor of Science in Computer Science\nKennesaw State University · Graduated May 2025"
+  },
+  {
+    "objectID": "about.html#connect",
+    "href": "about.html#connect",
+    "title": "About me",
+    "section": "Connect",
+    "text": "Connect\nDownload résumé (PDF) GitHub LinkedIn"
+  },
+  {
+    "objectID": "projects/biodiesel/index.html",
+    "href": "projects/biodiesel/index.html",
+    "title": "What Drives Biodiesel Prices?",
+    "section": "",
+    "text": "Fall 2025 · Individual research project · Kennesaw State University\nView on GitHub"
+  },
+  {
+    "objectID": "projects/biodiesel/index.html#the-problem",
+    "href": "projects/biodiesel/index.html#the-problem",
+    "title": "What Drives Biodiesel Prices?",
+    "section": "The problem",
+    "text": "The problem\nAs the energy market evolves, understanding renewable fuel prices is important for producers, businesses, and policymakers. I wanted to investigate how biodiesel prices move alongside conventional diesel and agricultural feedstock costs, and how major market events coincide with price fluctuations."
+  },
+  {
+    "objectID": "projects/biodiesel/index.html#the-data",
+    "href": "projects/biodiesel/index.html#the-data",
+    "title": "What Drives Biodiesel Prices?",
+    "section": "The data",
+    "text": "The data\nI worked with historical data from the USDA U.S. Bioenergy Statistics and the U.S. Energy Information Administration (EIA). My analysis focused on the 2007–2025 period, combining fuel prices, feedstock prices and supply indicators."
+  },
+  {
+    "objectID": "projects/biodiesel/index.html#my-approach",
+    "href": "projects/biodiesel/index.html#my-approach",
+    "title": "What Drives Biodiesel Prices?",
+    "section": "My approach",
+    "text": "My approach\n\nCleaned and transformed the data in R, selecting eight relevant tables from the original USDA dataset and incorporating EIA data.\nExplored historical price trends, distributions, volatility and major market events using ggplot2.\nApplied correlation analysis, regression and hypothesis testing to examine market relationships.\nExplored price forecasting with linear regression, Random Forest and ARIMA, and simulated alternative feedstock-price scenarios."
+  },
+  {
+    "objectID": "projects/biodiesel/index.html#key-findings",
+    "href": "projects/biodiesel/index.html#key-findings",
+    "title": "What Drives Biodiesel Prices?",
+    "section": "Key findings",
+    "text": "Key findings\n\n\n\nReported metric\nResult\n\n\n\n\nCorrelation between biodiesel and diesel prices\n0.83\n\n\nMultiple regression R²\nApproximately 0.82\n\n\nAverage biodiesel price premium\n$0.61 per gallon\n\n\n\nThe original analysis found that biodiesel prices moved closely with conventional diesel prices, while remaining more variable. Feedstock prices were also strongly associated with biodiesel pricing.\n\n\n\nHistorical biodiesel and conventional diesel prices, annotated with major market events."
+  },
+  {
+    "objectID": "projects/biodiesel/index.html#what-i-learned",
+    "href": "projects/biodiesel/index.html#what-i-learned",
+    "title": "What Drives Biodiesel Prices?",
+    "section": "What I learned",
+    "text": "What I learned\nThis was my first end-to-end data science project, completed during the first semester of my master’s program. It introduced me to real-world data preparation, statistical modeling, forecasting and the importance of communicating results in their industry context.\nWith what I have learned since then, I would give greater attention to time-series assumptions and out-of-sample forecast validation. The figures above are from my original exploratory study, and the observed associations should not be interpreted as causal effects.\nExplore the source code and datasets on GitHub"
+  },
+  {
+    "objectID": "projects/nfl/index.html",
+    "href": "projects/nfl/index.html",
+    "title": "Predicting NFL Game Outcomes",
+    "section": "",
+    "text": "Fall 2025 · Team project · Python for Data Science\nView on GitHub"
+  },
+  {
+    "objectID": "projects/nfl/index.html#the-question",
+    "href": "projects/nfl/index.html#the-question",
+    "title": "Predicting NFL Game Outcomes",
+    "section": "The question",
+    "text": "The question\nCan historical team performance metrics help explain and classify NFL game outcomes? Our team combined play-by-play and score data from the 2023 and 2024 seasons, with a binary home-team-win target."
+  },
+  {
+    "objectID": "projects/nfl/index.html#my-contribution",
+    "href": "projects/nfl/index.html#my-contribution",
+    "title": "Predicting NFL Game Outcomes",
+    "section": "My contribution",
+    "text": "My contribution\nI contributed to data cleaning and preparation, and developed exploratory Random Forest models. I examined classifier performance and feature importance to better understand which predictors influenced the model."
+  },
+  {
+    "objectID": "projects/nfl/index.html#our-approach",
+    "href": "projects/nfl/index.html#our-approach",
+    "title": "Predicting NFL Game Outcomes",
+    "section": "Our approach",
+    "text": "Our approach\n\nIntegrated play-by-play data from NFLsavant and game scores from ESPN.\nStandardized team identifiers and dates, and explored offensive and defensive metrics.\nEngineered features including points, turnovers, yards per play, big plays and success rates.\nCompared Logistic Regression, Linear SVM and Random Forest in the original study."
+  },
+  {
+    "objectID": "projects/nfl/index.html#what-the-analysis-showed",
+    "href": "projects/nfl/index.html#what-the-analysis-showed",
+    "title": "Predicting NFL Game Outcomes",
+    "section": "What the analysis showed",
+    "text": "What the analysis showed\n\n\n\nRandom Forest feature importance for my preliminary 200-tree experiment.\n\n\nAverage points scored, average yards allowed per play and average yards per play ranked highly in my archived Random Forest experiment. The plot reflects the preliminary experiment, not the final team model.\n\n\n\nOriginal exploratory distribution of yardage by down."
+  },
+  {
+    "objectID": "projects/nfl/index.html#what-i-learned",
+    "href": "projects/nfl/index.html#what-i-learned",
+    "title": "Predicting NFL Game Outcomes",
+    "section": "What I learned",
+    "text": "What I learned\nThis project developed my skills in combining data sources, engineering domain-specific features and evaluating supervised learning models. It also highlighted the importance of preventing data leakage and designing meaningful validation strategies.\nThe original model comparisons used different evaluation setups, and the archived Random Forest experiment was preliminary. I would use pregame-only features, one row per game and a chronological holdout to establish reliable forecasting performance. The repository preserves the historical notebooks rather than a fully reproduced final pipeline.\nExplore the notebooks on GitHub"
+  }
+]

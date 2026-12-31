@@ -1,0 +1,12 @@
+.quarto/
+_freeze/
+__pycache__/
+.ipynb_checkpoints/
+
+# never publish data files or notebooks with client data
+*.csv
+*.xlsx
+*.pbix
+
+/.quarto/
+**/*.quarto_ipynb

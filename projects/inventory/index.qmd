@@ -1,0 +1,82 @@
+---
+title: "Inventory Optimization for Southern Company"
+description: "Award-winning industry capstone using demand analysis, inventory policy optimization and simulation to balance working capital and service reliability."
+date: 2026-12-10
+date-format: "MMMM YYYY"
+categories: [Python, Optimization, Forecasting, Power BI]
+image: inventory_results.png
+---
+
+[Fall 2026 · Industry capstone · Southern Company]{.eyebrow}
+
+::: {.feature-note}
+**First-prize capstone project** · Kennesaw State University
+:::
+
+## The business challenge
+
+Spare-parts inventory ties up capital, but insufficient stock can compromise service and operational reliability. Our team partnered with Southern Company to investigate how reorder points and reorder quantities could be improved while meeting service-level targets appropriate to each item's criticality.
+
+## My contribution
+
+I analyzed inventory and optimized two decisions for each item I worked on. The reorder point determines when to place an order, and the reorder quantity determines how much to buy. I helped our team compare how different combinations affected inventory levels and service reliability.
+
+::: {.portfolio-photos .capstone-photos}
+![](capstone-group.jpg){fig-alt="Manuella with teammates and other participants at the Southern Company capstone presentation."}
+
+![](capstone-award.jpg){fig-alt="Manuella holding the team’s first-prize check in Atlanta."}
+:::
+
+[Our Southern Company capstone presentation and first-prize award, December 2026.]{.photo-caption}
+
+## The analytical workflow
+
+::: {.workflow}
+[Data cleaning]{.workflow-step}
+
+[Lead-time analysis]{.workflow-step}
+
+[Item segmentation]{.workflow-step}
+
+[Demand forecasting]{.workflow-step}
+
+[Daily replay simulation]{.workflow-step}
+
+[Power BI dashboard]{.workflow-step}
+:::
+
+We evaluated inventory decisions using different service-level requirements (90%, 95% and 98%). Rather than treating every item the same, the analysis prioritized the reliability needs of more critical materials while seeking inventory savings where feasible.
+
+## Results
+
+::: {.metric-strip}
+::: {.metric}
+[~$13M]{.metric-number}
+
+Potential inventory reduction
+:::
+::: {.metric}
+[94.9%]{.metric-number}
+
+Items meeting or exceeding target service
+:::
+::: {.metric}
+[~21,000]{.metric-number}
+
+Items with optimized policies
+:::
+:::
+
+The modeled recommendations indicated a potential reduction of approximately $13 million, or roughly 9% of on-hand inventory value, across approximately 38,000 optimizable items. Most projected savings arose in the 90% service-level segment; in the more critical segments, the focus remained on reliability.
+
+![Summary of reported modeled capstone outcomes.](inventory_results.png){width=100%}
+
+## Business impact
+
+The analysis illustrates how data-driven inventory policies can potentially release working capital while respecting service requirements. A Power BI dashboard brought the team's results together for decision-makers.
+
+These are **projected results from the team's modeled scenarios**, not confirmed realized savings or a guarantee of future service performance. The study was a team effort, and the company data, code and internal dashboard are not shared in this public portfolio.
+
+## What I learned
+
+This industry collaboration strengthened my experience translating uncertain demand and operational constraints into practical analytical decisions. It also reinforced the importance of balancing technical optimization with business priorities and communicating recommendations clearly.

@@ -1,0 +1,66 @@
+---
+pagetitle: "Manuella Naoussi"
+page-layout: custom
+listing:
+  id: project-list
+  contents:
+    - projects/addhealth/index.qmd
+    - projects/retail/index.qmd
+    - projects/nfl/index.qmd
+    - projects/biodiesel/index.qmd
+  type: grid
+  grid-columns: 2
+  sort: "date desc"
+  fields: [image, title, description, categories, date]
+  image-placeholder: images/placeholder.svg
+  image-height: 220px
+---
+
+::: {.wrap}
+
+::: {.hero}
+::: {.hero-words}
+[Data Science & Analytics]{.eyebrow}
+
+# Hi, I'm Manuella. [I make sense of data.]{.tagline} {.hero-title}
+
+::: {.hero-text}
+I'm a master's student in Data Science and Analytics at Kennesaw State University, passionate about bringing meaning to messy data and turning it into useful insights.
+:::
+
+[Explore my work](#projects){.btn-main} [Download résumé (PDF)](Manuella-Naoussi-Resume.pdf){.btn-line download="Manuella-Naoussi-Resume.pdf"} [GitHub](https://github.com/manuellanaoussi){.btn-line}
+:::
+
+::: {.portrait}
+![](images/portrait.webp){fig-alt="Portrait of Manuella Naoussi"}
+:::
+:::
+
+## Featured project {#projects}
+
+::: {.featured-project}
+::: {.featured-copy}
+[Industry capstone · Fall 2026 · First prize]{.eyebrow}
+
+### Inventory Optimization for Southern Company
+
+Our team used demand analysis, inventory policy optimization and simulation to identify a modeled inventory reduction of approximately $13 million while prioritizing service reliability.
+
+[Explore the case study](projects/inventory/index.qmd){.btn-main}
+:::
+::: {.featured-visual}
+![Reported modeled capstone outcomes.](projects/inventory/inventory_results.png)
+:::
+:::
+
+## Selected coursework
+
+::: {.section-note}
+From energy markets and sports analytics to public health and industry optimization, these projects reflect my growth across the master's program.
+:::
+
+::: {#project-list}
+
+:::
+
+:::

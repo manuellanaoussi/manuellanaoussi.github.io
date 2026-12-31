@@ -1,0 +1,70 @@
+---
+title: "What Drives Retail Profitability?"
+description: "Applied regression, weighted least squares, and interaction effects to uncover associations with profit across global markets."
+date: 2026-05-01
+date-format: "MMMM YYYY"
+categories: [R, Applied Regression, WLS, Business Analytics]
+image: correlation_matrix.jpg
+---
+
+[Spring 2026 · Team project · STAT 7210 Applied Regression]{.eyebrow}
+
+[View on GitHub](https://github.com/manuellanaoussi/Global-Retail-Profit-Analysis){.btn-main}
+
+## The problem
+
+How do pricing, discounts, shipping costs and market characteristics relate to profit? Our project used the Global Superstore dataset, covering 51,290 retail transactions across seven markets. The final analysis retained 51,287 observations after influence diagnostics and sensitivity analysis.
+
+## My contribution
+
+I led the analytical work, including data preparation, regression development, diagnostic assessment, variable selection and final model interpretation. My teammate, Niya Antoine, supported the project by reviewing the analyses and verifying the results.
+
+## Analytical approach
+
+- Explored relationships among sales, profit, quantity, discount and shipping costs.
+- Built an OLS regression model and evaluated its assumptions, multicollinearity and influential observations.
+- Investigated transformations and implemented Weighted Least Squares (WLS) to address nonconstant variance.
+- Used AIC-based model selection and assessed the Sales × Discount interaction with robust standard errors.
+
+## Results
+
+::: {.metric-strip}
+::: {.metric}
+[51,287]{.metric-number}
+
+Final sample
+:::
+::: {.metric}
+[0.669]{.metric-number}
+
+Reported adjusted weighted R²
+:::
+::: {.metric}
+[−1.547]{.metric-number}
+
+Sales × Discount coefficient
+:::
+:::
+
+The negative Sales × Discount interaction suggests that, conditional on the other modeled predictors, the marginal association of discount with profit becomes more negative as sales increase. This supports a closer look at discount policies for higher-value orders.
+
+![Original correlation and scatterplot matrix for continuous predictors.](correlation_matrix.jpg){width=100%}
+
+## Model diagnostics
+
+::: {.chart-pair}
+::: {}
+![Initial ordinary least squares residuals versus fitted values.](ols_residuals.jpg)
+:::
+::: {}
+![Weighted least squares residuals versus fitted values.](wls_residuals.jpg)
+:::
+:::
+
+Weighting changed the residual pattern. The final model still showed departures in the tails, so the diagnostics should not be interpreted as proof that every assumption holds.
+
+## What I learned
+
+I gained experience moving beyond fitting a model to evaluating its assumptions, investigating influential points, comparing alternatives and interpreting interactions in a business context. These observational associations are not causal; the reported fit is sample-based, and the original prepared workbook was not available for independent reproduction.
+
+[Explore the R analysis and research poster](https://github.com/manuellanaoussi/Global-Retail-Profit-Analysis){.btn-line}

@@ -1,0 +1,66 @@
+---
+title: "Depressive Symptom Trajectories from Adolescence to Adulthood"
+description: "Harmonized longitudinal survey waves and analyzed economic hardship, family dynamics and depressive symptoms using multilevel growth models."
+date: 2026-12-06
+date-format: "MMMM YYYY"
+categories: [Python, SAS, Longitudinal Analysis, Mixed Effects]
+image: wave_means.png
+---
+
+[Fall 2026 · Team project · STAT 7235 Applied Longitudinal Analysis]{.eyebrow}
+
+[View on GitHub](https://github.com/manuellanaoussi/AddHealth-Longitudinal-Analysis){.btn-main}
+
+## The research question
+
+How are adolescent economic hardship and family dynamics associated with depressive symptom trajectories from adolescence into adulthood?
+
+We analyzed the National Longitudinal Study of Adolescent to Adult Health (Add Health), using public-use data from Waves I–IV. The outcome was a harmonized nine-item CES-D depressive symptom score (0–27).
+
+::: {.metric-strip}
+::: {.metric}
+[3,331]{.metric-number}
+
+Participants
+:::
+::: {.metric}
+[13,324]{.metric-number}
+
+Repeated observations
+:::
+::: {.metric}
+[0.41]{.metric-number}
+
+Empty-model ICC
+:::
+:::
+
+## My contribution
+
+Meriem El Omrani led the literature review. We collaborated on data cleaning and preparation, and I developed the statistical analysis code, including growth modeling, model comparison and diagnostics in SAS. We worked together to interpret the findings.
+
+## Analytical approach
+
+- Explored and harmonized variables across survey waves using Python, including missing-value recoding and CES-D score construction.
+- Restructured repeated measurements for longitudinal analysis, centering age at 16.
+- Used SAS PROC MIXED to compare empty, linear and quadratic growth models and estimate between-person variability.
+- Fitted conditional models with baseline covariates, random age effects and selected cross-level interactions.
+- Evaluated model fit and residual diagnostics.
+
+## Key findings
+
+![Estimated mean CES-D scores across the four survey waves.](wave_means.png){width=100%}
+
+The reference profile exhibited a U-shaped age pattern, with a model-estimated minimum around age 23–24. The empty-model ICC indicates that approximately 41% of the variance was between participants.
+
+![Selected adjusted differences in CES-D scores at age 16.](adjusted_associations.png){width=100%}
+
+At age 16, economic hardship was associated with a 0.82-point higher symptom score after adjustment. The split/one-parent and deceased-parent categories were also associated with higher scores than living with both parents. The individual hardship-by-age interaction tests were not statistically significant; this does not establish that the association is identical at all ages.
+
+## What I learned
+
+This project strengthened my ability to prepare complex repeated measures, model change over time, interpret random and fixed effects, and communicate evidence responsibly. Complete-case selection and residual nonnormality are limitations, and the observational study cannot establish causation. CES-D scores measure symptoms rather than clinical diagnoses.
+
+For participant privacy, the repository includes selected code and aggregate visualizations only, not individual-level data or saved outputs.
+
+[Explore the Python and SAS code](https://github.com/manuellanaoussi/AddHealth-Longitudinal-Analysis){.btn-line}

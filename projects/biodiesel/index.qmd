@@ -1,0 +1,47 @@
+---
+title: "What Drives Biodiesel Prices?"
+description: "Exploring the relationship between U.S. biodiesel prices, fossil diesel, feedstock markets, and major economic events."
+date: 2025-12-01
+date-format: "MMMM YYYY"
+categories: [R, Regression, Time Series, Energy Analytics]
+image: biodiesel_event_plot.png
+---
+
+[Fall 2025 · Individual research project · Kennesaw State University]{.eyebrow}
+
+[View on GitHub](https://github.com/manuellanaoussi/BiodieselAnalysis){.btn-main}
+
+## The problem
+
+As the energy market evolves, understanding renewable fuel prices is important for producers, businesses, and policymakers. I wanted to investigate how biodiesel prices move alongside conventional diesel and agricultural feedstock costs, and how major market events coincide with price fluctuations.
+
+## The data
+
+I worked with historical data from the [USDA U.S. Bioenergy Statistics](https://www.ers.usda.gov/data-products/us-bioenergy-statistics/) and the [U.S. Energy Information Administration (EIA)](https://www.eia.gov/). My analysis focused on the 2007–2025 period, combining fuel prices, feedstock prices and supply indicators.
+
+## My approach
+
+- Cleaned and transformed the data in R, selecting eight relevant tables from the original USDA dataset and incorporating EIA data.
+- Explored historical price trends, distributions, volatility and major market events using ggplot2.
+- Applied correlation analysis, regression and hypothesis testing to examine market relationships.
+- Explored price forecasting with linear regression, Random Forest and ARIMA, and simulated alternative feedstock-price scenarios.
+
+## Key findings
+
+| Reported metric | Result |
+|---|---:|
+| Correlation between biodiesel and diesel prices | 0.83 |
+| Multiple regression R² | Approximately 0.82 |
+| Average biodiesel price premium | $0.61 per gallon |
+
+The original analysis found that biodiesel prices moved closely with conventional diesel prices, while remaining more variable. Feedstock prices were also strongly associated with biodiesel pricing.
+
+![Historical biodiesel and conventional diesel prices, annotated with major market events.](biodiesel_event_plot.png){width=100%}
+
+## What I learned
+
+This was my first end-to-end data science project, completed during the first semester of my master's program. It introduced me to real-world data preparation, statistical modeling, forecasting and the importance of communicating results in their industry context.
+
+With what I have learned since then, I would give greater attention to time-series assumptions and out-of-sample forecast validation. The figures above are from my original exploratory study, and the observed associations should not be interpreted as causal effects.
+
+[Explore the source code and datasets on GitHub](https://github.com/manuellanaoussi/BiodieselAnalysis){.btn-line}
